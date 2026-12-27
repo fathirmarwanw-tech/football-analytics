@@ -22,18 +22,21 @@ The goal is to provide an interface where users can explore match information, c
 ## Tech Stack
 
 ### Frontend
+
 - React
 - TypeScript
 - Vite
 - Tailwind CSS
 
 ### Planned Backend
+
 - Node.js
 - Express.js
 - PostgreSQL
 - Prisma ORM
 
 ### Tools
+
 - Git
 - GitHub
 
@@ -51,6 +54,7 @@ football-analytics/
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js
 - npm
 - Git
